@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.Insets?>
+
+<HBox xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.NavbarController"
+      spacing="30" alignment="CENTER" styleClass="navbar">
+
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <ImageView fx:id="logoImage" fitHeight="35" fitWidth="150"/>
+    <Pane HBox.hgrow="ALWAYS"/>
+
+    <HBox spacing="20" alignment="CENTER">
+        <Button text="Accueil" onAction="#goToHome" styleClass="nav-button"/>
+        <Button text="Boutique" onAction="#goToProducts" styleClass="nav-button"/>
+        <Button text="À propos"  styleClass="nav-button"/>
+        <Button text="Contact"  styleClass="nav-button"/>
+    </HBox>
+
+    <Pane HBox.hgrow="ALWAYS"/>
+
+    <HBox spacing="5" alignment="CENTER">
+         <ImageView fx:id="favorisIcon" fitWidth="20" fitHeight="20"/>
+        <ImageView fx:id="cartIcon" fitWidth="20" fitHeight="20"/>
+        <ImageView fx:id="userIcon" fitWidth="25" fitHeight="20"/>
+        <Label text="Compte" styleClass="nav-button"/>
+    </HBox>
+</HBox>

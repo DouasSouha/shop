@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controllers.ProductListController">
+    
+    <top>
+        <VBox alignment="CENTER_LEFT" spacing="10" style="-fx-padding: 20;">
+            <Label text="Produits par catégorie : " style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+            <Label fx:id="categoryLabel" text="Featured" style="-fx-font-size: 16px; -fx-text-fill: #16a085;" />
+        </VBox>
+    </top>
+
+    <!-- LEFT (Sidebar) -->
+    <left>
+    <VBox spacing="10" style="-fx-background-color: #f5f5f5; -fx-padding: 20;" BorderPane.alignment="CENTER">
+        <Button text="Tous les produits" onAction="#showTous" styleClass="sidebar-button"/>
+        <Button text="Smartphones" onAction="#showSmartphones" styleClass="sidebar-button"/>
+        <Button text="Laptops" onAction="#showLaptops" styleClass="sidebar-button"/>
+        <Button text="Headphones" onAction="#showHeadphones" styleClass="sidebar-button"/>
+        <Button text="Smartwatches" onAction="#showSmartwatches" styleClass="sidebar-button"/>
+    </VBox>
+</left>
+
+    <!-- أمثلة على استعمال Insets -->
+<top>
+    <VBox fx:id="topBar" alignment="CENTER" spacing="10">
+        <Label text="Nos Produits" fx:id="productTitle"/>
+    </VBox>
+</top>
+
+
+    <center>
+        <FlowPane fx:id="productsContainer"  hgap="25" vgap="30">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+        </FlowPane>
+    </center>
+</BorderPane>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.Insets?>
+
+<ScrollPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controllers.HomeController"
+            fitToWidth="true"
+            styleClass="scroll-root">
+
+    <content>
+        <VBox spacing="20" styleClass="main-background">
+
+
+
+            <!-- Banner -->
+            <StackPane alignment="CENTER" styleClass="banner-wrapper">
+            <padding>
+        <Insets top="20"/> <!-- تزيد فراغ من الفوق بين navbar و banner -->
+    </padding>
+                <HBox spacing="40" alignment="CENTER" styleClass="banner-section">
+                    <VBox alignment="CENTER_LEFT" spacing="10" prefWidth="500">
+                        <Label fx:id="bannerSubtitle" styleClass="banner-subtitle"/>
+                        <Label fx:id="bannerTitle" styleClass="banner-title" wrapText="true"/>
+                        <HBox spacing="15">
+                            <Button fx:id="bannerButton" text="Acheter maintenant" styleClass="cta-button"/>
+                            <Button text="Voir les offres →" styleClass="secondary-button"/>
+                        </HBox>
+                    </VBox>
+                    <ImageView fx:id="bannerImage" fitHeight="230" fitWidth="320" preserveRatio="true"/>
+                </HBox>
+            </StackPane>
+
+            <!-- Dots -->
+            <HBox fx:id="dotsContainer" alignment="CENTER" spacing="8"/>
+
+<!-- Title -->
+<Label text="Nos catégories" styleClass="section-title" />
+
+<!-- Categories Grid -->
+<GridPane fx:id="categoriesGrid" hgap="10" vgap="20" styleClass="categories-grid" alignment="CENTER">
+    <columnConstraints>
+        <ColumnConstraints  percentWidth="20"/>
+        <ColumnConstraints percentWidth="20"/>
+    </columnConstraints>
+</GridPane>
+
+
+            <!-- Testimonials Section Title -->
+            <Label text="Témoignages de nos clients" styleClass="section-title"/>
+
+            <!-- Testimonials dynamically loaded -->
+            <FlowPane fx:id="testimonialsContainer" hgap="25" vgap="25" alignment="CENTER" styleClass="testimonial-grid"/>
+
+            
+
+        </VBox>
+    </content>
+</ScrollPane>

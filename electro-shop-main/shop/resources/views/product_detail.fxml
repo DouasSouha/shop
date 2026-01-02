@@ -1,0 +1,40 @@
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.ProductDetailController"
+            prefWidth="800" prefHeight="500" style="-fx-background-color: white;">
+    <HBox spacing="30" alignment="CENTER_LEFT" AnchorPane.topAnchor="20.0" AnchorPane.leftAnchor="20.0">
+        
+        <!-- Left: Main Image -->
+        <VBox spacing="10" alignment="CENTER">
+            <ImageView fx:id="mainImage" fitWidth="280" fitHeight="280"/>
+        </VBox>
+
+        <!-- Right: Details -->
+        <VBox spacing="10" alignment="TOP_LEFT">
+            <Label fx:id="titleLabel" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+            <Label fx:id="ratingLabel" style="-fx-text-fill: #ff6f00; -fx-font-size: 14px;"/>
+            <Label fx:id="descriptionLabel" wrapText="true" maxWidth="400"/>
+
+            <HBox spacing="10" alignment="BASELINE_LEFT">
+                <Label fx:id="priceLabel" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: black;"/>
+                <Label fx:id="oldPriceLabel" style="-fx-text-fill: gray; -fx-strikethrough: true;"/>
+            </HBox>
+
+            <!-- Table of Specs -->
+            <GridPane hgap="15" vgap="8">
+                <Label text="Brand" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <Label fx:id="brandLabel" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Color" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <Label fx:id="colorLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Category" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <Label fx:id="categoryLabel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            </GridPane>
+
+            <!-- Buttons -->
+            <HBox spacing="10" alignment="CENTER_LEFT" style="-fx-padding: 10 0 0 0;">
+                <Button text="Add to Cart" style="-fx-background-color: #f0f0f0; -fx-text-fill: black;"/>
+                <Button text="Buy now" style="-fx-background-color: #ff6f00; -fx-text-fill: white;"/>
+            </HBox>
+        </VBox>
+    </HBox>
+</AnchorPane>
